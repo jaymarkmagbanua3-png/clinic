@@ -1,0 +1,15 @@
+Student Found: kevin (ID: 8)
+Classes Enrolled: 7
+  - CLASS-10A (ID: 3, Year: 2026)
+  - CLASS-10A (ID: 3, Year: 2026)
+  - CLASS-10A (ID: 3, Year: 2026)
+  - CLASS-10A (ID: 3, Year: 2026)
+  - CLASS-10A (ID: 3, Year: 2026)
+  - CLASS-10A (ID: 3, Year: 2026)
+  - 221 (ID: 8, Year: 2026)
+Grades Records: 1
+  - Subject: 4, Score: 2.00
+Attendance Records: 3
+  - Date: 2026-03-13, Status: Present
+  - Date: 2026-03-13, Status: Present
+  - Date: 2026-03-17, Status: Excused

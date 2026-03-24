@@ -1,0 +1,5 @@
+Database test results:
+✅ No constraints referencing 'students' table
+
+Testing attendance insert...
+✅ Attendance insert successful

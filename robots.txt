@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Block access to sensitive files
+Disallow: /config/
+Disallow: /includes/
+Disallow: /admin/
+Disallow: /teacher/
+Disallow: /parent/
+Disallow: /student/
+Disallow: /*.php$
+Disallow: /private/
+
+# Allow important pages
+Allow: /index.php
+Allow: /select_role.php
+Allow: /login.php
+Allow: /messages_final.php
+Allow: /leaves.php
+Allow: /events.php
+Allow: /notifications.php
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1

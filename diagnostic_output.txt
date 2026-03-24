@@ -1,0 +1,9 @@
+✓ Database connected
+✓ Attendance table exists
+✓ Grades table exists
+✓ No constraints referencing 'students' table
+✓ Current FK constraints:
+  - attendance.student_id → users
+  - grades.student_id → users
+
+✓ All tests passed!

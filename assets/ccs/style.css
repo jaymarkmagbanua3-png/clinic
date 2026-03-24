@@ -1,0 +1,20 @@
+:root {
+    --primary: #1e3a8a;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.table th {
+    background-color: #f1f5f9;
+}
+
+.status-present { color: #10b981; font-weight: bold; }
+.status-absent  { color: #ef4444; font-weight: bold; }
+.status-late    { color: #f59e0b; font-weight: bold; }
