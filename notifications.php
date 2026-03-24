@@ -85,16 +85,19 @@ $notifications = $notifications_stmt->get_result();
     <style>
         .notification-container {
             max-width: 1000px;
-            margin: 20px auto;
-            padding: 20px;
+            margin: 0 auto;
+            padding: 15px;
         }
         .tabs {
             display: flex;
+            flex-wrap: wrap;
             gap: 10px;
             margin-bottom: 20px;
             border-bottom: 2px solid #ddd;
         }
         .tabs button {
+            flex: 1;
+            min-width: 140px;
             padding: 10px 20px;
             border: none;
             background: #f0f0f0;
@@ -147,7 +150,7 @@ $notifications = $notifications_stmt->get_result();
         }
         .checkbox-group {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
             gap: 10px;
             margin-top: 10px;
         }

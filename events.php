@@ -74,7 +74,8 @@ $next_year     = $month+1 > 12 ? $year+1 : $year;
 <style>
 body { background:#f0f4f8; }
 .calendar-header { background: linear-gradient(135deg,#667eea 0%,#764ba2 100%); color:white; border-radius:12px 12px 0 0; padding:18px 24px; }
-.calendar-grid  { display:grid; grid-template-columns:repeat(7,1fr); border-left:1px solid #e9ecef; border-top:1px solid #e9ecef; background:white; }
+.calendar-wrapper { overflow-x: auto; -webkit-overflow-scrolling: touch; width: 100%; }
+.calendar-grid  { display:grid; grid-template-columns:repeat(7,1fr); min-width: 700px; border-left:1px solid #e9ecef; border-top:1px solid #e9ecef; background:white; }
 .cal-day-name   { background:#f8f9fa; text-align:center; font-weight:600; font-size:13px; color:#6c757d; padding:8px; border-right:1px solid #e9ecef; border-bottom:1px solid #e9ecef; }
 .cal-day        { min-height:90px; padding:6px; border-right:1px solid #e9ecef; border-bottom:1px solid #e9ecef; position:relative; }
 .cal-day:hover  { background:#f8f9fa; }
@@ -109,8 +110,9 @@ body { background:#f0f4f8; }
         <a href="?month=<?= $next_month ?>&year=<?= $next_year ?>" class="btn btn-sm btn-light"><i class="fas fa-chevron-right"></i></a>
     </div>
 
-    <div class="calendar-grid">
-        <?php foreach(['Sun','Mon','Tue','Wed','Thu','Fri','Sat'] as $d): ?>
+    <div class="calendar-wrapper">
+        <div class="calendar-grid">
+            <?php foreach(['Sun','Mon','Tue','Wed','Thu','Fri','Sat'] as $d): ?>
         <div class="cal-day-name"><?= $d ?></div>
         <?php endforeach; ?>
 
@@ -132,6 +134,7 @@ body { background:#f0f4f8; }
             <?php endforeach; endif; ?>
         </div>
         <?php endfor; ?>
+        </div>
     </div>
 
     <!-- Legend -->
